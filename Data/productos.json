@@ -1,0 +1,84 @@
+[
+    {
+        "id": 101,
+        "title": "Impresión de Autos de colecciones (PLA)",
+        "price": 15000,
+        "description": "Una réplica detallada de autos de colección, impresa en PLA de alta calidad.",
+        "category": "Decoración",
+        "material": "PLA",
+        "image": "../Assets/Autitos.jpeg" 
+    },
+    {
+        "id": 102,
+        "title": "Prototipo de Personalizados (ABS)",
+        "price": 8000,
+        "description": "Impreso en ABS para alta resistencia y durabilidad.",
+        "category": "Industrial",
+        "material": "ABS",
+        "image": "../Assets/CuchillsoyPistolas.jpeg"
+    },
+    {
+        "id": 103,
+        "title": "Miniatura de Héroe",
+        "price": 20000,
+        "description": "Figura de coleccionista con detalles ultrafinos",
+        "category": "Modelismo",
+        "material": "PLA",
+        "image": "../Assets/Muñeco.jpeg"
+    },
+    {
+        "id": 104,
+        "title": "Maceta (PLA)",
+        "price": 12000,
+        "description": "Maceta con diseño bonitos moderno para suculentas y pequeños cactus.",
+        "category": "Hogar",
+        "material": "PLA",
+        "image": "../Assets/Macetas.jpeg"
+    },
+    {
+        "id": 105,
+        "title": "Base elevadora de Monitores (PETG)",
+        "price": 25000,
+        "description": "Organizador modular para escritorio, impreso en PETG resistente.",
+        "category": "Utilidad",
+        "material": "PETG",
+        "image": "../Assets/Monitor.jpeg"
+    },
+    {
+        "id": 106,
+        "title": "Figuras Personalizadas",
+        "price": 15000,
+        "description": "Personalizamos tus figuras mediante una foto.",
+        "category": "Utilidad",
+        "material": "PLA",
+        "image": "../Assets/FiguraPersonalizada.jpeg"
+    },
+    {
+        "id": 107,
+        "title": "Marcadores de Paginas",
+        "price": 5000,
+        "description": "Personalizamos Marcadores de Paginas.",
+        "category": "Utilidad",
+        "material": "PLA",
+        "image": "../Assets/Marcador de pagina.jpeg"
+    },
+    {
+        "id": 108,
+        "title": "Porta Lapices",
+        "price": 13000,
+        "description": "Personalizamos tus Lapiceros.",
+        "category": "Hogar",
+        "material": "PLA",
+        "image": "../Assets/Lapiceros.jpeg"
+    },
+    {
+        "id": 109,
+        "title": "Soportes para Celulares",
+        "price": 10000,
+        "description": "Diseñamos todo tipo de soportes.",
+        "category": "Industrial",
+        "material": "PLA",
+        "image": "../Assets/Soportes.jpeg"
+    }
+    
+]

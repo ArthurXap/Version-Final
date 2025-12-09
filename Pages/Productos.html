@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo - FenixPrint 3D</title>
+    <meta name="description" content="Catálogo de productos de impresión 3D: modelos destacados, soluciones industriales y decoración. Compra en línea.">
+    
+    <link rel="icon" href="../Fovicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../CSS/Style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <a href="../index.html" aria-label="Ir a la página de inicio">
+                <img src="../Assets/LOGO.png" alt="Logo de FenixPrint 3D">
+            </a>
+            <h1>FenixPrint 3D</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="./Productos.html">Catálogo</a></li>
+                <li><a href="./Reseñas.html">Opiniones</a></li>
+                <li><a href="./Contacto.html">Cotizar</a></li>
+            </ul>
+        </nav>
+        <a href="#carrito" id="cart-icon" aria-label="Ver carrito de compras" tabindex="0">
+            <i class="fas fa-shopping-cart" style="color: white; font-size: 1.5rem;"></i>
+            <span id="cart-count" style="background-color: #ffc107; color: #333; border-radius: 50%; padding: 2px 7px; font-size: 0.8rem; position: relative; top: -10px; left: -5px; font-weight: 700;">0</span>
+        </a>
+    </header>
+
+    <main id="catalogo-page">
+        
+        <section id="catalogo-principal">
+        <h2><i class="fas fa-search-dollar"></i> Explorar Catálogo Dinámico</h2>
+
+        <div class="filter-bar">
+            <label for="category-filter">Filtrar por Categoría:</label>
+            <select id="category-filter">
+                <option value="all">Todas las Categorías</option>
+                </select>
+        </div>
+        
+        <div id="productos-list" class="productos-container">
+            </div>
+    </section>
+    
+    <hr>
+    <section id="productos-destacados" class="productos">
+        </section>
+            
+        </div>
+        
+        <hr>
+        <section id="carrito">
+            </section>
+        <hr>
+        
+        <section id="carrito">
+            <h2><i class="fas fa-shopping-cart"></i> Tu Carrito de Compras</h2>
+            <div id="cart-content">
+                <p id="empty-cart-message">Tu carrito está vacío.</p>
+                <table id="cart-table" style="width: 100%; border-collapse: collapse; display: none;">
+                    <thead>
+                        <tr>
+                            <th style="padding: 10px; border-bottom: 2px solid #007bff; text-align: left;">Producto</th>
+                            <th style="padding: 10px; border-bottom: 2px solid #007bff; text-align: right;">Precio</th>
+                            <th style="padding: 10px; border-bottom: 2px solid #007bff; text-align: center;">Cantidad</th>
+                            <th style="padding: 10px; border-bottom: 2px solid #007bff; text-align: right;">Subtotal</th>
+                            <th style="padding: 10px; border-bottom: 2px solid #007bff; text-align: center;">Eliminar</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cart-items-body">
+                        </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3" style="padding: 10px; text-align: right; font-weight: 700;">Total a Pagar:</td>
+                            <td id="cart-total" style="padding: 10px; text-align: right; font-weight: 700; color: #28a745;">$0.00</td>
+                            <td></td>
+                        </tr>
+                    </tfoot>
+                </table>
+                <div id="checkout-container" style="text-align: right; margin-top: 20px; display: none;">
+                    <button id="checkout-button" class="contacto-form button" style="width: 25%; margin: 0; background-color: #007bff;">
+                        <i class="fas fa-credit-card"></i> Finalizar Compra
+                    </button>
+                    <p id="purchase-message" style="margin-top: 10px; font-weight: 700; color: #28a745;"></p> 
+                </div>
+            </div>
+        </section>
+        
+        <hr> <section id="productos-destacados" class="productos">
+            <h2><i class="fas fa-star-of-life"></i> Modelos Destacados (Estatícos)</h2>
+            <div class="productos-container">
+                <div class="card">
+                    <img src="../Assets/Figuras.jpeg" alt="Miniatura de figura de acción impresa en 3D">
+                    <h3>Miniatura Detallada <i class="fas fa-palette"></i></h3>
+                    <p>Figuras coleccionables con detalles nítidos.</p>
+                </div>
+            </div>
+        </section>
+
+        </main>
+
+    <footer>
+        <p>&copy; 2025 FenixPrint 3D. Tu Socio en Fabricación Aditiva.</p>
+    </footer>
+
+    <script src="../JS/script.js"></script> 
+</body>
+</html>

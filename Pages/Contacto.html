@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotizar - FenixPrint 3D</title>
+    <meta name="description" content="Solicita una cotización personalizada para tu proyecto de impresión 3D. Envía tu archivo STL y detalles del material.">
+    
+    <link rel="icon" href="../Fovicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../CSS/Style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <a href="../index.html" aria-label="Ir a la página de inicio">
+                <img src="../Assets/LOGO.png" alt="Logo de FenixPrint 3D">
+            </a>
+            <h1>FenixPrint 3D</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="./Productos.html">Catálogo</a></li>
+                <li><a href="./Reseñas.html">Opiniones</a></li>
+                <li><a href="./Contacto.html">Cotizar</a></li>
+            </ul>
+        </nav>
+        <a href="./Productos.html#carrito" id="cart-icon" aria-label="Ver carrito de compras" tabindex="0">
+            <i class="fas fa-shopping-cart" style="color: white; font-size: 1.5rem;"></i>
+            <span id="cart-count" style="background-color: #28a745; color: white; border-radius: 50%; padding: 2px 7px; font-size: 0.8rem; position: relative; top: -10px; left: -5px;">0</span>
+        </a>
+    </header>
+
+    <main>
+        <section id="contacto">
+            <h2><i class="fas fa-calculator"></i> Cotiza Tu Proyecto 3D</h2>
+            <p>Envíanos tus requerimientos para una cotización personalizada. **<span style="color: #007bff; font-weight: 700;">¡Si tienes el archivo STL, menciónalo en el mensaje!</span>**</p>
+            <form id="contact-form" action="https://formspree.io/f/TU_ENDPOINT_FORMSPREE" method="POST" class="contacto-form">
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" name="nombre" required aria-required="true">
+                    <small id="error-nombre" class="error-text" style="color: red; display: none;"></small>
+                </div>
+                <div class="form-group">
+                    <label for="email">Correo Electrónico:</label>
+                    <input type="email" id="email" name="email" required aria-required="true">
+                    <small id="error-email" class="error-text" style="color: red; display: none;"></small>
+                </div>
+                <div class="form-group">
+                    <label for="material">Material Preferido (Opcional):</label>
+                    <input type="text" id="material" name="material" placeholder="Ej: PLA, Resina, ABS">
+                </div>
+                <div class="form-group">
+                    <label for="mensaje">Detalles del Proyecto / Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" required aria-required="true"></textarea>
+                    <small id="error-mensaje" class="error-text" style="color: red; display: none;"></small>
+                </div>
+                <button type="submit"><i class="fas fa-paper-plane"></i> Solicitar Cotización</button>
+            </form>
+            <p id="form-message" style="margin-top: 20px; text-align: center; font-weight: 700;"></p>
+    </main>
+
+    <footer>
+        <p>Email: xap332@gmail.com | Teléfono: [123456789]</p>
+        <p>&copy; 2025 FenixPrint 3D. Tu Socio en Fabricación Aditiva.</p>
+        <p>Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="../JS/script.js"></script> 
+
+</body>
+</html>
